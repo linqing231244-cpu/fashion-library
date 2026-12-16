@@ -1,0 +1,14 @@
+时尚搭配库 · 授权总览 / Licensing Overview
+==========================================
+
+数据事实（品牌、品名、价格、官方链接、风格定义、名人上身条目中的事实部分）
+  → CC BY 4.0（知识共享 署名 4.0 国际）
+  使用须署名来源「时尚搭配库」，附许可链接并注明是否修改。
+  说明见 LICENSE_CC_BY.txt；全文 https://creativecommons.org/licenses/by/4.0/
+
+手册与代码（含 README.md）
+  → MIT License，见 LICENSE_MIT.txt。
+
+图片
+  → 不在本包内，不以任何开源许可再发布。数据中的 sourceImageUrl 仅为
+    品牌官方图片直链，图片权利归品牌/原权利人所有。
