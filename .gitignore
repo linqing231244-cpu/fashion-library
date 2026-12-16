@@ -1,0 +1,24 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local / temporary
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+
+# Release archives (publish via GitHub/Gitee Release, do not commit)
+*.zip
+*.tar.gz
