@@ -1,0 +1,43 @@
+数据事实许可：CC BY 4.0（知识共享 署名 4.0 国际）
+Data Facts Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+本部署包内的数据事实部分——包括但不限于品牌、品名、价格、官方链接、风格定义文字、
+名人上身条目中的人物、身份、出处与日期等事实性内容——以 CC BY 4.0 许可开放。
+
+The factual data in this package — including but not limited to brand names, product names,
+prices, official links, style definitions, and the persons, identities, sources and dates in
+the celebrity-worn entries — is licensed under CC BY 4.0.
+
+您可以自由地：
+
+- 共享 — 以任何媒介或格式复制、发行本数据；
+- 改编 — 修改、转换、演绎本数据，并用于任何目的，包括商业目的。
+
+You are free to:
+
+- Share — copy and redistribute the data in any medium or format;
+- Adapt — remix, transform, and build upon the data for any purpose, even commercially.
+
+惟须遵守以下条件：
+
+- 署名 — 您必须给出适当的署名（注明来源「时尚搭配库」）、提供指向本许可的链接，
+  并标明是否对数据作出过修改。您可以用任何合理的方式署名，但不得以任何方式暗示
+  许可人为您或您的使用背书。
+- 没有附加限制 — 您不得附加任何法律条款或技术措施，限制他人行使本许可已许可的权利。
+
+Attribution — You must give appropriate credit (credit the source as "时尚搭配库" / Fashion
+Matching Library), provide a link to the licence, and indicate if changes were made.
+You may do so in any reasonable manner, but not in any way that suggests the licensor
+endorses you or your use.
+
+No additional restrictions — You may not apply legal terms or technological measures that
+legally restrict others from doing anything the licence permits.
+
+许可全文：https://creativecommons.org/licenses/by/4.0/
+Full licence text: https://creativecommons.org/licenses/by/4.0/
+
+不适用范围：
+本许可不覆盖品牌模特图与名人上身照片——图片不在本包内，也不以本许可再发布。
+图片的权利仍归原权利人所有，使用图片须另行取得权利人许可或依据法律规定。
+This licence does not cover brand model photos or celebrity photos, which are not included
+in this package and are not re-licensed here. Image rights remain with their owners.
