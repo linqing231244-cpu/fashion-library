@@ -65,7 +65,7 @@ python3 scripts/validate.py
 ├── contributions/                  # 待维护者合并的新增单品投稿
 ├── scripts/
 │   └── validate.py                 # 数据校验脚本（仅标准库）
-└── .github/                        # Issue / PR 模板与自动校验
+└── .github/                        # Issue / PR 模板（校验需手动运行 scripts/validate.py）
 ```
 
 ## 你可以怎样使用和参与
