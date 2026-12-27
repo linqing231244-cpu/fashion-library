@@ -19,6 +19,14 @@
 | `batchMonth` | string | 否 | 入库批次，如 `2026-12`。 |
 | `createdAt` | string | 否 | 记录创建时间。 |
 | `verification` | string | 建议 | 核验日期、渠道档位、图片类型、价格/在售状态、未核实项。不要写入账号、订单、客户等个人信息。 |
+| `categoryL1` / `categoryL2` | string | 否 | 品类一级/二级（2026-12-26 扩展字段，存量回填中，未填留空）。 |
+| `elementTags` / `silhouette` / `fabric` / `pattern` / `colorMain` | array/string | 否 | 元素标签、廓形、面料、图案、主色（扩展字段，未回填留空）。 |
+| `secondaryStyleSlug` / `secondaryConfidence` / `secondaryEvidence` | string/number | 否 | 副风格标签（仅强易混对且命中至少 2 个标志元素时打，不计款数）。 |
+| `occasion` / `season` / `ageFit` | string/array | 否 | 场合、季节、年龄适配（扩展字段）。 |
+| `channelTier` / `currencyNormalized` / `inStock` | string/bool | 否 | 渠道档位、币种、记录时点在售状态。 |
+| `imageUrl` / `imageType` / `hasImage` | string/bool | 否 | 图片直链、图片类型、是否有图。 |
+| `imageSource` / `whiteBgStatus` / `callableDerived` | string | 否 | 图片来源、白底状态、可调用派生（2026-12-26 新增，存量为 `unknown`，不猜填）。 |
+| `judgeConfidence` / `judgeEvidence` / `missingInfo` | number/string | 否 | 风格判定置信度、证据与缺失信息。 |
 
 ## `data/styles.json`（风格）
 
